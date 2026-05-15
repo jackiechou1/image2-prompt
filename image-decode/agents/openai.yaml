@@ -1,0 +1,5 @@
+interface:
+  display_name: "ImageDecode"
+  short_description: "Reverse engineer reference images into copy-ready image prompts"
+  icon: "image"
+  primary_color: "#7C3AED"
